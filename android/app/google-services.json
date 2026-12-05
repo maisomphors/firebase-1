@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "451642880314",
+    "project_id": "fir-1-f2f7c",
+    "storage_bucket": "fir-1-f2f7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:451642880314:android:0c9db77466f7944ab52003",
+        "android_client_info": {
+          "package_name": "com.example.duc_edu_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0UGvAlNmRuaY1_qZfhu2Oh3wg1pAe-cA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
